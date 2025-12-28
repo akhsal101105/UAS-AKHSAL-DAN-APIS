@@ -1,0 +1,178 @@
+/* ===== Reset dasar ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+    background: #f3f4f6;
+    color: #111827;
+}
+
+/* ===== Sidebar ===== */
+.sidebar {
+    width: 240px;
+    background: linear-gradient(180deg, #1f2937, #111827);
+    color: #fff;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 4px 0 10px rgba(0,0,0,0.2);
+    z-index: 100;
+}
+
+.sidebar-header {
+    padding: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid #374151;
+}
+
+.sidebar-menu {
+    flex: 1;
+    padding-top: 10px;
+}
+
+.sidebar-menu a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 20px;
+    color: #d1d5db;
+    text-decoration: none;
+    transition: 0.2s;
+    font-size: 14px;
+}
+
+.sidebar-menu a:hover {
+    background: rgba(255,255,255,0.08);
+    color: #fff;
+}
+
+.sidebar-menu a.active {
+    background: #2563eb;
+    color: #fff;
+    border-left: 4px solid #60a5fa;
+}
+
+.menu-group {
+    padding: 12px 20px;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #9ca3af;
+    margin-top: 15px;
+}
+
+/* ===== Sidebar footer ===== */
+.sidebar-footer {
+    padding: 15px;
+    border-top: 1px solid #374151;
+}
+
+.sidebar-footer .logout {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #f87171;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.sidebar-footer .logout:hover {
+    background: rgba(248,113,113,0.15);
+    color: #fecaca;
+}
+
+/* ===== Content area ===== */
+.content {
+    margin-left: 260px;
+    padding: 25px;
+}
+
+/* ===== Header dalam content ===== */
+.content h1 {
+    margin-bottom: 20px;
+}
+
+/* ===== Card (opsional buat dashboard) ===== */
+.card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+}
+
+/* ===== Table ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+table th, table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #e5e7eb;
+    text-align: left;
+}
+
+table th {
+    background: #f9fafb;
+    font-weight: 600;
+}
+
+table tr:hover {
+    background: #f3f4f6;
+}
+
+/* ===== Button ===== */
+button, .btn {
+    background: #2563eb;
+    color: #fff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover, .btn:hover {
+    background: #1d4ed8;
+}
+
+/* ===== Form ===== */
+input, select, textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+    margin-bottom: 10px;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+/* ===== Badge (optional) ===== */
+.badge {
+    background: #ef4444;
+    color: white;
+    padding: 2px 6px;
+    border-radius: 12px;
+    font-size: 10px;
+    margin-left: auto;
+}
